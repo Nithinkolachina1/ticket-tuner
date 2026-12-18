@@ -1,0 +1,12 @@
+torch==2.6.0
+peft==0.15.2
+transformers==4.51.3
+trl==0.17.0
+accelerate==1.16.0
+datasets==3.6.0
+mlflow-skinny==2.22.0
+numpy==1.26.4
+pandas==2.2.3
+pyarrow==19.0.1
+fastapi>=0.115
+uvicorn>=0.34
